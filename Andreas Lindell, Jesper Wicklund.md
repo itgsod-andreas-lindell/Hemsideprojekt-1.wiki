@@ -37,4 +37,4 @@ Vi gjorde klart alla Mockups till hemsidan med alla funktioner inc, nu ska flöd
 ***
 **Flödesschema**
 ***
-
+![](file:///Users/andreas.lindell/Dropbox/Flo%CC%88desschema.png)
