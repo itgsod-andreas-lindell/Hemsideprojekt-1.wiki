@@ -37,4 +37,10 @@ Vi gjorde klart alla Mockups till hemsidan med alla funktioner inc, nu ska flöd
 ***
 **Flödesschema**
 ***
-![](file:///Users/andreas.lindell/Dropbox/Flo%CC%88desschema.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Main.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Hitta&boka.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Rate&feedback.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Menu.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/O%CC%88ppettider.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Omoss.png)
+![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Flo%CC%88desschema.png)
