@@ -50,5 +50,7 @@ CRAP är en struktur som man använder till bilder eller hemsidor, så att de fo
 ![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Flo%CC%88desschema.png)
 ***
 **Feedback**
-*** Planeringen var väldig rörig, men de fixade det och gjorde paragrafer så att det såg bättre ut. De glömde crap, men de la in det samma lektion. 
+*** 
+Planeringen var väldig rörig, men de fixade det och gjorde paragrafer så att det såg bättre ut. De glömde crap, men de la in det samma lektion. 
 / feedback av Joachim Törnqvist och Thomas Westerlund. 
+***
