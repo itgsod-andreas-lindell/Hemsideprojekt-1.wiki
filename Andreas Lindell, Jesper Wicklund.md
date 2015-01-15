@@ -35,6 +35,10 @@ Vi kom fram med "Main menu" till våran hemsida och ska fortsätta med att göra
 ***
 Vi gjorde klart alla Mockups till hemsidan med alla funktioner inc, nu ska flödesschemat görs som sammanfattar hur vår hemsida ska fungera och hur allt hör ihop med varandra. vi har också skannat in vår mockup så att vi kan photoshop:a dem.
 ***
+**C.R.A.P**
+***
+CRAP är en struktur som man använder till bilder eller hemsidor, så att de fokus på det viktiga innehållet på bilderna/hemsidan. Detta hjäper om man snabbt vill få ut budskap så som rea eller en viktig studie. 
+***
 **Flödesschema**
 ***
 ![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Main.png)
@@ -44,3 +48,7 @@ Vi gjorde klart alla Mockups till hemsidan med alla funktioner inc, nu ska flöd
 ![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/O%CC%88ppettider.png)
 ![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Omoss.png)
 ![](https://raw.githubusercontent.com/itgsod-andreas-lindell/Hemsideprojekt-1/master/Images/Flo%CC%88desschema.png)
+***
+**Feedback**
+*** Planeringen var väldig rörig, men de fixade det och gjorde paragrafer så att det såg bättre ut. De glömde crap, men de la in det samma lektion. 
+/ feedback av Joachim Törnqvist och Thomas Westerlund. 
